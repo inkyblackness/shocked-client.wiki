@@ -7,7 +7,7 @@ This collection of pages documents the usage of shocked-client.
 > it has no Undo.
 
 # Index
-* [Usage](Usage) - Starting the application
+* [Startup](Startup) - Starting the application
 * Level Control Mode
 * Level Map Mode
 * [Level Objects Mode](LevelObjectsMode) - Modifying the contents of a level
