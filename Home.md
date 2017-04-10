@@ -6,6 +6,8 @@ This collection of pages documents the usage of shocked-client.
 > Furthermore, this editor is unforgiving. It makes no backups on its own, it does not ask for confirmation of actions, and
 > it has no Undo.
 
+This editor tries to hide technical details as much as possible, though, some properties or relationships may not be abstracted in a feasible way. For these cases, it is highly recommended to read the corresponding details from [ss-specs](https://github.com/inkyblackness/ss-specs).
+
 # Index
 * [Startup](Startup) - Starting the application
 * Level Control Mode

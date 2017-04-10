@@ -23,6 +23,8 @@ The type of objects can be changed, as long as all selected objects share the sa
 
 ```Base properties``` are those all objects have. These are properties such as position and orientation. ```Class properties``` are specific to class and only few object types have similar parameters across classes.
 
+Especially for the class-specific properties, it may be necessary to know their meaning as documented in ss-specs. Here is the main entry page for the level-specific information: https://github.com/inkyblackness/ss-specs/blob/master/archives/levelObjects.md#class-tables-and-entries
+
 ### Removing objects
 Selected objects can be removed. Simply ```click``` on the button labelled ```Delete``` and all the selected objects will be removed from the level.
 
