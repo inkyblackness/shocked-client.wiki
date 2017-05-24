@@ -10,6 +10,8 @@ This editor tries to hide technical details as much as possible, though, some pr
 
 # Index
 * [Startup](Startup) - Starting the application
+* [PropertyEditing](PropertyEditing) - General information on GUI controls
+* [Game Objects Mode](GameObjectsMode) - Modifying the global properties of objects
 * Level Control Mode
 * Level Map Mode
 * [Level Objects Mode](LevelObjectsMode) - Modifying the contents of a level
