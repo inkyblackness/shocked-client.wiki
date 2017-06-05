@@ -11,7 +11,8 @@ This editor tries to hide technical details as much as possible, though, some pr
 # Index
 * [Startup](Startup) - Starting the application
 * [PropertyEditing](PropertyEditing) - General information on GUI controls
-* [Game Objects Mode](GameObjectsMode) - Modifying the global properties of objects
-* Level Control Mode
+* [Level Control Mode](LevelControlMode) - Level selection and level properties
 * Level Map Mode
 * [Level Objects Mode](LevelObjectsMode) - Modifying the contents of a level
+* [Game Objects Mode](GameObjectsMode) - Modifying the global properties of objects
+* [Game Textures Mode](GameTexturesMode) - Modifying the global properties of textures
