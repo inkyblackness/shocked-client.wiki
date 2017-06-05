@@ -13,4 +13,4 @@ After selecting, the four texture bitmaps are displayed.
 
 The name and use-text values can be read according to the selected language. Available languages are "STD" (English), "FRA" (French), and "GER" (German).
 
-```Animation group``` properties are relevant for texture animations. Textures need to be assigned to an animation group to participate in animation. Refer to the [Level Control Mode]() for details.
+```Animation group``` properties are relevant for texture animations. Textures need to be assigned to an animation group to participate in animation. Refer to the [Level Control Mode](LevelControlMode.md) for details.
