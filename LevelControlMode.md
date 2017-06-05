@@ -35,6 +35,6 @@ A surveillance source can be any object, and the object's position and orientati
 
 #### Texture animation
 
-It is possible to animate textures, although at a cost. For animated textures it is necessary to put all frames of the animation into the level textures next to each other. These textures need to be within a texture group (see [Game Textures Mode](GameTexturesMode.md)). Via this group the animation is configured.
+It is possible to animate textures, although at a cost. For animated textures it is necessary to put all frames of the animation into the level textures next to each other. These textures need to be within a texture group (see [Game Textures Mode](GameTexturesMode)). Via this group the animation is configured.
 
 Furthermore the game supports only three animation groups in parallel.
