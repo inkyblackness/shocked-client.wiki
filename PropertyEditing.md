@@ -4,6 +4,17 @@ Some modes provide controls for modifying properties. For the majority of proper
 
 ### Common Controls
 
+#### Labels (Text)
+
+All labels allow copying their text into the clipboard. When hovering with the mouse cursor over a label, ```press``` the keyboard shortcut for copying (```Ctrl+C```) to put the text of the label into the clipboard. Paste the text then in a text editor for further use.
+
+Some labels, which are mode dependent, allow modification of their value through the following means:
+* Pasting: Similar to copying, with a text in the clipboard, hover the mouse cursor over the label and ```press``` the keyboard shortcut for pasting (```Ctrl+V```).
+* File Drop: It is also possible to ```drag-and-drop``` a text file from the file browser onto a label.
+
+If successful, the text will be updated. Mode documentation will note which fields allow modification.
+
+
 #### Combo Box
 
 This is a box which allows a single selection from a list of items. Combo boxes can be identified by their three dots (...) on their right side.
