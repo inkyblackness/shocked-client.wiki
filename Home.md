@@ -12,7 +12,7 @@ This editor tries to hide technical details as much as possible, though, some pr
 * [Startup](Startup) - Starting the application
 * [PropertyEditing](PropertyEditing) - General information on GUI controls
 * [Level Control Mode](LevelControlMode) - Level selection and level properties
-* Level Map Mode
+* [Level Map Mode](LevelMapMode) - Modifying the layout of a level
 * [Level Objects Mode](LevelObjectsMode) - Modifying the contents of a level
 * [Electronic Messages Mode](ElectronicMessagesMode) - Modifying electronic messages
 * [Game Objects Mode](GameObjectsMode) - Modifying the global properties of objects
