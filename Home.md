@@ -18,3 +18,4 @@ This editor tries to hide technical details as much as possible, though, some pr
 * [Game Objects Mode](GameObjectsMode) - Modifying the global properties of objects
 * [Game Textures Mode](GameTexturesMode) - Modifying the global properties of textures
 * [Bitmaps Mode](BitmapsMode) - Modifying general bitmap resources
+* [Texts Mode](TextsMode) - Modifying general text resources

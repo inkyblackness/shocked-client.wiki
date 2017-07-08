@@ -25,3 +25,11 @@ The following text labels allow modification (either through pasting, or file-dr
 * Sender: Upper half of the left MFD display
 * Subject: Lower half of the left MFD display
 * Text: Both verbose and terse, depending on the current display setting
+
+
+### Audio
+
+If the electronic messages are accompanied with audio, this can be imported and exported.
+
+To import audio, ```drag``` a compatible audio file from the file browser and ```drop``` it onto the audio field, which displays the current length in seconds, or the text "no audio".
+To export the current audio, perform another ```drag-and-drop``` action, this time dragging a folder, into which the exported audio shall be saved.

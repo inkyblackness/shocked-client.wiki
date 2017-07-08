@@ -48,3 +48,13 @@ This control always shows the selected texture on the left side, and the list of
 The list can be scrolled by using the ```mouse wheel```. To select a texture, ```click``` on one within the list, and the preview will be updated. Furthermore, the selected texture is also highlighted in the list.
 
 When ```clicking``` on the texture preview (the leftmost thumbnail that can't be scrolled), the list is scrolled to the selected texture.
+
+#### Audio labels
+
+Resources with audio can be imported and exported.
+
+To import audio, ```drag``` a compatible audio file from the file browser and ```drop``` it onto the audio field, which displays the current length in seconds, or the text "no audio".
+To export the current audio, perform another ```drag-and-drop``` action, this time dragging a folder, into which the exported audio shall be saved.
+
+Exported audio will always be as ```.wav``` files, in unsigned 8-bit PCM format with one channel (mono).
+Import supports ```.wav``` files with one channel, in either 16-bit PCM or 8-bit PCM format. For the best sound quality, it is recommended to already provide 8-bit files as sound utilities will have better conversion algorithms than the editor.
