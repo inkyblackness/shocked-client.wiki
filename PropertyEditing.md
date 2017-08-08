@@ -58,3 +58,14 @@ To export the current audio, perform another ```drag-and-drop``` action, this ti
 
 Exported audio will always be as ```.wav``` files, in unsigned 8-bit PCM format with one channel (mono).
 Import supports ```.wav``` files with one channel, in either 16-bit PCM or 8-bit PCM format. For the best sound quality, it is recommended to already provide 8-bit files as sound utilities will have better conversion algorithms than the editor.
+
+#### Block puzzle editing
+
+Block puzzles have their own, dedicated control that shows when selecting a panel with a block puzzle (and properly specified data storage object). Based on the layout parameters of the puzzle, this control shows the grid using characters. A cell can be changed by using the ```Mouse Wheel```, and offers the following cell types:
+* ```"."```: Empty cell
+* ```"X"```: Inactive switching node
+* ```"+"```: Active switching node
+* ```"F"```: A full node (forwarding power with one incoming connection)
+* ```"H"```: A hollow node (forwarding power with two incoming connections)
+
+> Nodes ```"+"```, ```"F"```, and ```"H"``` have two variants each. The second variant is in brackets, e.g. ```"(F)"```. These variants are handled equally by the engine, and haven't been encountered in the original game. To be on the save side, use those without brackets.
