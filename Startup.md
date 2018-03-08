@@ -21,6 +21,11 @@ You can also force saving of changes by pressing ```Ctrl+S``` at any time in the
 
 > Saving is an asynchronous operation. Please wait a few seconds after a save operation was started, before closing the editor. You might lose data otherwise.
 
+#### UI scaling
+The UI defaults to a scale that is suitable for a "regular" display, such as ones with a vertical resolution of 1080 pixels. Since over time displays with a high pixel density (such as "4K" displays) will become regular, the UI would become too small to be readable.
+
+To scale the UI accordingly, specify the parameter ```--scale``` with an argument such as ```2.0```.  This parameter takes arguments in the range from ```0.5``` to ```10.0```.
+
 ### Window & Output
 The editor opens a window, which can be resized, within which all actions are performed. Should the application be started from the console, this is where any internal output might show up - including errors.
 
