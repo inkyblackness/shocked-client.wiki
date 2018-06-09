@@ -26,6 +26,10 @@ The UI defaults to a scale that is suitable for a "regular" display, such as one
 
 To scale the UI accordingly, specify the parameter ```--scale``` with an argument such as ```2.0```.  This parameter takes arguments in the range from ```0.5``` to ```10.0```.
 
+#### Mouse scrolling
+In early versions of the GUI editor, the mouse wheel scrolled slider and texture-selection controls "inverted". Since v.1.2.0, scrolling "up" lets the slider and the texture gallery go to the right.
+If you still want the old behaviour, specify the startup parameter ```--invertedSliderScroll```.
+
 ### Window & Output
 The editor opens a window, which can be resized, within which all actions are performed. Should the application be started from the console, this is where any internal output might show up - including errors.
 
